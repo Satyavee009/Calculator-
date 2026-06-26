@@ -1,0 +1,45 @@
+<!DOCTYPE html>  
+<html>  
+<head>  
+    <title>Satyaveer Calculator</title>  
+    <style>  
+        body { font-family: Arial; text-align: center; padding: 20px; }  
+        input { padding: 10px; margin: 5px; font-size: 16px; }  
+        button { padding: 10px 20px; margin: 5px; font-size: 16px; }  
+        h3 { color: green; }  
+    </style>  
+</head>  
+<body>  
+    <h2>Satyaveer ka Calculator 🔥</h2>  
+    <input type="number" id="num1" placeholder="Pehla number">  
+    <input type="number" id="num2" placeholder="Dusra number"><br><br>  
+    <button onclick="add()">Jod ➕</button>  
+    <button onclick="sub()">Ghata ➖</button>  
+    <button onclick="mul()">Guna ✖️</button>  
+    <button onclick="div()">Bhaag ➗</button>  
+    <h3 id="result">Jawab: </h3>  
+  
+    <script>  
+        function add() {  
+            let a = parseFloat(document.getElementById('num1').value);  
+            let b = parseFloat(document.getElementById('num2').value);  
+            document.getElementById('result').innerText = 'Jawab: ' + (a + b);  
+        }  
+        function sub() {  
+            let a = parseFloat(document.getElementById('num1').value);  
+            let b = parseFloat(document.getElementById('num2').value);  
+            document.getElementById('result').innerText = 'Jawab: ' + (a - b);  
+        }  
+        function mul() {  
+            let a = parseFloat(document.getElementById('num1').value);  
+            let b = parseFloat(document.getElementById('num2').value);  
+            document.getElementById('result').innerText = 'Jawab: ' + (a * b);  
+        }  
+        function div() {  
+            let a = parseFloat(document.getElementById('num1').value);  
+            let b = parseFloat(document.getElementById('num2').value);  
+            document.getElementById('result').innerText = 'Jawab: ' + (a / b);  
+        }  
+    </script>  
+</body>  
+</html>  
